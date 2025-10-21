@@ -1,0 +1,13 @@
+:root{--bg:#f7f9fb;--muted:#666}
+body{font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:#111;margin:0}
+.container{max-width:960px;margin:0 auto;padding:1rem}
+.app-header{background:#fff;border-bottom:1px solid #eee}
+.app-header .container{display:flex;justify-content:space-between;align-items:center}
+.app-footer{margin-top:2rem;padding:1rem;text-align:center;color:var(--muted)}
+.project-list ul{list-style:none;padding:0}
+.project-list li{background:#fff;padding:0.75rem;margin-bottom:0.5rem;border:1px solid #eee}
+.role-form label{display:block;margin-bottom:0.5rem}
+.role-form input,.role-form select{display:block;padding:0.4rem;width:100%;margin-top:0.25rem}
+.grid{display:flex;gap:1rem}
+.left{flex:2}
+.right{flex:1}
